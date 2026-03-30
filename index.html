@@ -1,0 +1,27 @@
+<html>
+<head>
+    <title>Exercício 3 - DOM</title>
+</head>
+<body>
+
+<form id="meuFormulario">
+
+Nome: <input type="text" id="nome"><br><br>
+
+Email: <input type="email" id="email"><br><br>
+
+<button type="submit">Enviar</button>
+
+</form>
+
+<script>
+
+document.getElementById("meuFormulario").addEventListener("submit", function(event) {
+
+event.preventDefault();
+
+let nome = document.getElementById("nome").value;
+let email = document.getElementById("email").value;
+
+console.log("Nome:", nome);
+console.log("Email:", email);
